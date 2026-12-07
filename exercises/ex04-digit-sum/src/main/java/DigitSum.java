@@ -22,6 +22,15 @@ public class DigitSum {
      */
     public static int digitSum(int n) {
         // TODO: complete
-        return 0;
+        int sum = 0;
+        int i = 0;
+        String number = String.valueOf(n);
+        while (i < number.length()) {
+            char c = number.charAt(i);
+            if (c != '-') {
+                sum += Integer.parseInt(String.valueOf(c));
+            }
+            i++;        }
+        return sum;
     }
 }
