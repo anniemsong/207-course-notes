@@ -50,15 +50,15 @@ abstract class User {
 }
 
 class Member {
+  - memberNumber : String
   + Member()
   + placeHold() : void
-
 }
 
 class Librarian {
   + Librarian()
-  + addItems() : void
-  + waiveFee() : void
+  + addItem(item : Item) : void
+  + waiveFee(member : Member) : void
 }
 
 class Hold {
@@ -75,5 +75,7 @@ User <|-- Member
 User <|-- Librarian
 Hold --> Member
 Hold --> Item
+Librarian ..> Item
+Librarian ..> Member
 
 @enduml
